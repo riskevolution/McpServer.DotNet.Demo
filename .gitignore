@@ -1,0 +1,43 @@
+# Build artifacts
+bin/
+obj/
+*.user
+*.suo
+
+# VS Code & JetBrains Rider
+.vscode/
+.idea/
+*.DotSettings.user
+
+# VS / MSBuild
+*.ncrunch*
+*.vs/
+*.log
+*.cache
+*.dbmdl
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Local NuGet source EXCEPTION (keep only your custom NuGet packages)
+# If you want to keep `.nupkg` in NugetPackages/, comment out this block:
+# NugetPackages/
+# !NugetPackages/*.nupkg
+
+# Python interop (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyproj.user
+
+# Logs & dumps
+*.log
+*.dmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
