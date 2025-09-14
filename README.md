@@ -108,13 +108,6 @@ All MCP servers write detailed logs to their respective `logs\` subdirectories:
 - [Troubleshooting Guide](./TROUBLESHOOTING.md) - Common issues and solutions
 - [MCP Protocol Reference](https://spec.modelcontextprotocol.io/) - Official specification
 
-## 🤝 Contributing
-
-1. Follow the established directory structure
-2. Use the standardized deployment paths
-3. Include comprehensive logging
-4. Test with Claude Desktop before submitting
-5. Update this README with new servers
 
 ## 📄 License
 
