@@ -2,6 +2,13 @@
 
 A collection of Model Context Protocol (MCP) servers built with .NET, designed to integrate seamlessly with Claude Desktop. This collection demonstrates various architectural approaches from simple console applications to rich WPF applications with embedded web UIs.
 
+| Title                     | Link                                                                                                                        |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| MCP Server Collection     | [Open](https://github.com/riskevolution/McpServer.DotNet.Demo/blob/main/src/ReadME.md)                                      |
+| McpServer.DotNet.Demo     | [Open](https://github.com/riskevolution/McpServer.DotNet.Demo/blob/main/src/McpServer.DotNet.Demo/ReadME.md)                |
+| Claude Desktop Screenshot | [Open](https://github.com/riskevolution/McpServer.DotNet.Demo/blob/main/src/McpServer.DotNet.Demo/ClaudeInitialSuccess.png) |
+
+
 ## 📁 Directory Structure
 
 This project uses a standardized directory structure across Windows systems for both development and deployment.
